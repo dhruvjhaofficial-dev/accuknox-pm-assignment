@@ -17,7 +17,10 @@ The wireframe has three screens, and each one answers a single question for the 
 | 3. Respond and Report | What do I do about it, and how do I record it? | Click "Choose response" |
 
 "ClusterGuard" is a placeholder product name used in the wireframe. All data shown in the screens is sample data.
-
+##page1 <img width="979" height="700" alt="Screenshot 2026-12-09 at 12 11 39 PM" src="https://github.com/user-attachments/assets/370aba8d-b1f8-4945-b154-ee253ad96779" />
+##page2 <img width="979" height="700" alt="Screenshot 2026-12-09 at 12 11 59 PM" src="https://github.com/user-attachments/assets/fdac2d6f-1dbb-41d0-8d67-ad1e358b0aa8" />
+##page3 <img width="980" height="700" alt="Screenshot 2026-12-09 at 12 12 19 PM" src="https://github.com/user-attachments/assets/fca07d89-f4f5-4528-ac8a-dcbd3438efee" />
+#page3 <img width="980" height="700" alt="Screenshot 2026-12-09 at 12 12 35 PM" src="https://github.com/user-attachments/assets/0d1875b5-a42e-4201-9a3a-281413f96d8f" />
 ## Problem Statement and User Persona
 
 <table>
